@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sobe e Desce (Up and Down) — Hugo Rosário</title>
-  <meta name="description" content="Sobe e Desce (Up and Down) para Android por Hugo Rosário. Mais de 100 mil transferências no Google Play. Jogo individual de 4 jogadores contra 3 adversários de IA.">
+  <meta name="description" content="Sobe e Desce v2.2 para Android por Hugo Rosário. Mais de 100 mil transferências no Google Play. Visual Clube de Cartas, multi-jogador local (Bluetooth/Wi-Fi), IA justa, 6 temas, 8 idiomas e ranking diário.">
   <meta property="og:title" content="Sobe e Desce (Up and Down) — Hugo Rosário">
-  <meta property="og:description" content="Clássico jogo de cartas português para 4 jogadores individuais com conquistas e classificações online.">
+  <meta property="og:description" content="Clássico jogo de cartas português para 4 jogadores individuais, agora com multi-jogador local e ranking diário na versão 2.2.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hugorosario.github.io/up-and-down/">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
@@ -58,7 +58,7 @@
               <h1 data-i18n="sd.title">Sobe e Desce</h1>
               <span class="app-alt-name" data-i18n="sd.alt_name">Up and Down</span>
             </div>
-            <p class="app-meta" data-i18n="sd.meta">100K+ transferências · 3,9 ★ (2,6 mil críticas) · PEGI 3 · Gratuito · Android 4.4+</p>
+            <p class="app-meta" data-i18n="sd.meta">v2.2 · 100K+ transferências · 3,9 ★ (2,6 mil críticas) · PEGI 3 · Gratuito · Android 7.0+</p>
           </div>
           <a class="btn btn-primary app-header-cta" href="https://play.google.com/store/apps/details?id=com.hugorosario.sobedesce" target="_blank" rel="noopener noreferrer" data-i18n="common.download_play">Transferir no Google Play ↗</a>
         </div>
@@ -85,28 +85,24 @@
 
         <div class="gallery-track" role="region" aria-label="Capturas de ecrã do Sobe e Desce">
           <button type="button" class="gallery-item">
-            <img src="../assets/images/sobedesce-shot-1.webp" alt="Menu principal" data-i18n-alt="sd.shot_1" loading="lazy">
-            <span class="gallery-caption" data-i18n="sd.shot_1">Menu principal</span>
+            <img src="../assets/images/sobedesce-shot-1.webp" alt="Menu principal v2.0 — Clube de Cartas" data-i18n-alt="sd.shot_1" loading="lazy">
+            <span class="gallery-caption" data-i18n="sd.shot_1">Menu principal v2.0 — Clube de Cartas</span>
           </button>
           <button type="button" class="gallery-item">
-            <img src="../assets/images/sobedesce-shot-2.webp" alt="Escolha das cartas a trocar" data-i18n-alt="sd.shot_2" loading="lazy">
-            <span class="gallery-caption" data-i18n="sd.shot_2">Escolha das cartas a trocar</span>
+            <img src="../assets/images/sobedesce-shot-2.webp" alt="Mesa de jogo com baralho vetorial e destaque dourado" data-i18n-alt="sd.shot_2" loading="lazy">
+            <span class="gallery-caption" data-i18n="sd.shot_2">Mesa de jogo com baralho vetorial e destaque dourado</span>
           </button>
           <button type="button" class="gallery-item">
-            <img src="../assets/images/sobedesce-shot-3.webp" alt="Seleção do naipe de trunfo" data-i18n-alt="sd.shot_3" loading="lazy">
-            <span class="gallery-caption" data-i18n="sd.shot_3">Seleção do naipe de trunfo</span>
+            <img src="../assets/images/sobedesce-shot-3.webp" alt="Guia visual de cortes e trunfos" data-i18n-alt="sd.shot_3" loading="lazy">
+            <span class="gallery-caption" data-i18n="sd.shot_3">Guia visual de cortes e trunfos</span>
           </button>
           <button type="button" class="gallery-item">
-            <img src="../assets/images/sobedesce-shot-4.webp" alt="Mesa de jogo com cartas jogáveis em destaque" data-i18n-alt="sd.shot_4" loading="lazy">
-            <span class="gallery-caption" data-i18n="sd.shot_4">Mesa de jogo com cartas jogáveis em destaque</span>
+            <img src="../assets/images/sobedesce-shot-4.webp" alt="Regras visuais e ordem das cartas" data-i18n-alt="sd.shot_4" loading="lazy">
+            <span class="gallery-caption" data-i18n="sd.shot_4">Regras visuais e ordem das cartas</span>
           </button>
           <button type="button" class="gallery-item">
-            <img src="../assets/images/sobedesce-shot-5.webp" alt="Folha de classificação" data-i18n-alt="sd.shot_5" loading="lazy">
-            <span class="gallery-caption" data-i18n="sd.shot_5">Folha de classificação</span>
-          </button>
-          <button type="button" class="gallery-item">
-            <img src="../assets/images/sobedesce-shot-6.webp" alt="Cortar o baralho" data-i18n-alt="sd.shot_6" loading="lazy">
-            <span class="gallery-caption" data-i18n="sd.shot_6">Cortar o baralho</span>
+            <img src="../assets/images/sobedesce-shot-5.webp" alt="Opções: regras, 6 temas de mesa e 8 idiomas" data-i18n-alt="sd.shot_5" loading="lazy">
+            <span class="gallery-caption" data-i18n="sd.shot_5">Opções: regras, 6 temas de mesa e 8 idiomas</span>
           </button>
         </div>
       </div>
@@ -117,33 +113,49 @@
         <div class="section-heading">
           <h2 data-i18n="sd.about_title">Sobre o jogo</h2>
         </div>
-        <p class="prose" data-i18n="sd.about_body">O Sobe e Desce é um jogo de cartas muito popular em Portugal. Disputado por quatro jogadores sem equipas, cada jogador joga apenas para si com o objetivo de fazer vazas.</p>
+        <p class="prose" data-i18n="sd.about_body">O clássico jogo de cartas português, agora na versão 2.2 com Multi-Jogador Local e ranking diário. Jogado por 4 jogadores sem equipas — cada um por si — com um baralho de 40 cartas, o objetivo é ganhar vazas para baixar a pontuação até zero antes dos adversários.</p>
 
         <ul class="feature-list">
           <li>
-            <strong data-i18n="sd.feat_1_t">4 jogadores individuais</strong>
-            <span data-i18n="sd.feat_1_d">Sem parcerias nem equipas: cada decisão conta apenas para a tua pontuação.</span>
+            <strong data-i18n="sd.feat_1_t">Multi-Jogador Local (sem internet)</strong>
+            <span data-i18n="sd.feat_1_d">Joga presencialmente com até 4 amigos por Bluetooth/Wi-Fi (Google Nearby), com PIN opcional, bots nos lugares livres, reconexão automática e desforra imediata.</span>
           </li>
           <li>
-            <strong data-i18n="sd.feat_2_t">3 adversários de IA</strong>
-            <span data-i18n="sd.feat_2_d">Joga offline em qualquer altura contra três jogadores controlados por Inteligência Artificial.</span>
+            <strong data-i18n="sd.feat_2_t">Visual Clube de Cartas e rotação total</strong>
+            <span data-i18n="sd.feat_2_d">Baralho vetorial 5:7, animações a 60fps, destaque dourado e suporte completo a portrait e landscape em telemóvel e tablet.</span>
           </li>
           <li>
-            <strong data-i18n="sd.feat_3_t">Foco nas vazas</strong>
-            <span data-i18n="sd.feat_3_d">As cartas não valem pontos individuais — o objetivo é simplesmente fazer vazas.</span>
+            <strong data-i18n="sd.feat_3_t">IA justa e sem batota</strong>
+            <span data-i18n="sd.feat_3_d">Decide com as 5 cartas iniciais, escolhe Copas no Escuro às cegas e raciocina apenas com informação pública das vazas jogadas.</span>
           </li>
           <li>
-            <strong data-i18n="sd.feat_4_t">Trunfo e troca de cartas</strong>
-            <span data-i18n="sd.feat_4_d">Escolhe o naipe de trunfo (Copas a dobrar) e decide que cartas trocar antes da ronda.</span>
+            <strong data-i18n="sd.feat_4_t">Regras autênticas e configuráveis</strong>
+            <span data-i18n="sd.feat_4_d">Pontuação inicial (15 a 100), trunfos especiais (Copas ou Paus), Virar Trunfo, Copas no Escuro (4×) e corte manual do baralho.</span>
           </li>
           <li>
-            <strong data-i18n="sd.feat_5_t">Conquistas</strong>
-            <span data-i18n="sd.feat_5_d">Desbloqueia conquistas à medida que jogas e dominas as partidas.</span>
+            <strong data-i18n="sd.feat_5_t">6 temas de mesa, vazas e guia visual</strong>
+            <span data-i18n="sd.feat_5_d">Clube Clássico, Taberna Portuguesa (verso Azulejo), 2 temas de 4 cores, Veludo Bordô e Natal, além de placar em pergaminho e guia em 4 abas.</span>
           </li>
           <li>
-            <strong data-i18n="sd.feat_6_t">Classificações online</strong>
-            <span data-i18n="sd.feat_6_d">Partilha a tua pontuação nas tabelas online para desafiar amigos.</span>
+            <strong data-i18n="sd.feat_6_t">Offline, 8 idiomas e Ranking Diário</strong>
+            <span data-i18n="sd.feat_6_d">100% offline sem conta obrigatória, seletor de 8 idiomas, cartão Top 3 Hoje no menu principal e conquistas/classificações opcionais no Google Play Games.</span>
           </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2 data-i18n="sd.news_title">Novidades (v2.2)</h2>
+        </div>
+
+        <ul class="changelog-list">
+          <li data-i18n="sd.news_1">Novo Multi-Jogador Local (Nearby): joga com até 4 amigos por Bluetooth/Wi-Fi, sem precisar de internet.</li>
+          <li data-i18n="sd.news_2">Cria ou entra em mesas próximas com PIN opcional, nickname editável e bots nos lugares livres.</li>
+          <li data-i18n="sd.news_3">Reconexão automática em quedas de ligação e desforra imediata na mesma mesa.</li>
+          <li data-i18n="sd.news_4">Mensagens centrais de espera redesenhadas para telemóvel e tablet (portrait e landscape).</li>
+          <li data-i18n="sd.news_5">Política de privacidade atualizada e melhorias de estabilidade.</li>
         </ul>
       </div>
     </section>
@@ -155,9 +167,9 @@
         </div>
 
         <ol class="rules-list">
-          <li data-i18n="sd.rule_1"><strong>Baralho reduzido:</strong> joga-se individualmente com 4 jogadores e um baralho tradicional de 40 cartas.</li>
-          <li data-i18n="sd.rule_2"><strong>Vazas, não pontos de carta:</strong> ao contrário da Sueca, não existe contagem de 120 pontos; importa apenas ganhar vazas.</li>
-          <li data-i18n="sd.rule_3"><strong>Trunfo e troca:</strong> após o corte do baralho e escolha do trunfo, cada jogador pode trocar cartas antes de iniciar as vazas.</li>
+          <li data-i18n="sd.rule_1"><strong>4 jogadores individuais, 40 cartas:</strong> não há equipas e retiram-se os 8, 9 e 10 do baralho.</li>
+          <li data-i18n="sd.rule_2"><strong>Baixar até zero:</strong> o objetivo é ganhar vazas para descer a pontuação (o 7 vence Rei, Valete e Dama); perder todas as vazas faz a pontuação subir.</li>
+          <li data-i18n="sd.rule_3"><strong>Trunfos especiais e trocas:</strong> inclui Copas ou Paus a dobrar ou obrigar a jogar, Virar Trunfo, Copas no Escuro (4×) e corte manual do baralho.</li>
         </ol>
       </div>
     </section>
@@ -175,7 +187,7 @@
           </div>
           <div class="spec-item">
             <dt data-i18n="sd.spec_ver">Versão</dt>
-            <dd>1.8</dd>
+            <dd>2.2</dd>
           </div>
           <div class="spec-item">
             <dt data-i18n="sd.spec_release">Lançamento</dt>
@@ -183,11 +195,15 @@
           </div>
           <div class="spec-item">
             <dt data-i18n="sd.spec_updated">Atualização</dt>
-            <dd data-i18n="sd.spec_updated_val">10 de setembro de 2024</dd>
+            <dd data-i18n="sd.spec_updated_val">23 de dezembro de 2026</dd>
           </div>
           <div class="spec-item">
             <dt data-i18n="sd.spec_platform">Plataformas</dt>
-            <dd data-i18n="sd.spec_platform_val">Android (4.4+), Windows</dd>
+            <dd data-i18n="sd.spec_platform_val">Android (7.0+), Windows</dd>
+          </div>
+          <div class="spec-item">
+            <dt data-i18n="sd.spec_langs">Idiomas</dt>
+            <dd data-i18n="sd.spec_langs_val">8 (PT, EN, ES, FR, DE, IT, 中文, हिन्दी)</dd>
           </div>
           <div class="spec-item">
             <dt data-i18n="sd.spec_price">Modelo</dt>
@@ -199,7 +215,7 @@
           </div>
           <div class="spec-item">
             <dt data-i18n="sd.spec_privacy">Privacidade</dt>
-            <dd><a href="https://suecajogo.web.app/privacy_policy.html" target="_blank" rel="noopener noreferrer" data-i18n="sd.spec_privacy_val">Política de Privacidade</a></dd>
+            <dd><a href="https://sobedescejogo.web.app/privacy_policy.html" target="_blank" rel="noopener noreferrer" data-i18n="sd.spec_privacy_val">Política de Privacidade</a></dd>
           </div>
         </dl>
       </div>
@@ -212,7 +228,7 @@
           <div class="other-game-info">
             <div class="other-game-label" data-i18n="sd.other_label">Outro jogo</div>
             <div class="other-game-title" data-i18n="sd.other_title">Sueca</div>
-            <div class="other-game-desc" data-i18n="sd.other_desc">O clássico português em duplas, com modo offline e multiplayer online.</div>
+            <div class="other-game-desc" data-i18n="sd.other_desc">Versão 4.1 — o clássico português em duplas, offline, online e com ranking diário.</div>
           </div>
           <span class="btn btn-secondary" data-i18n="common.view_page">Ver página →</span>
         </a>
@@ -226,7 +242,7 @@
       <div class="footer-links">
         <a href="mailto:hugo.violante@gmail.com">hugo.violante@gmail.com</a>
         <a href="https://github.com/hugorosario" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://suecajogo.web.app/privacy_policy.html" target="_blank" rel="noopener noreferrer" data-i18n="footer.privacy">Política de Privacidade</a>
+        <a href="https://sobedescejogo.web.app/privacy_policy.html" target="_blank" rel="noopener noreferrer" data-i18n="footer.privacy">Política de Privacidade</a>
       </div>
     </div>
   </footer>

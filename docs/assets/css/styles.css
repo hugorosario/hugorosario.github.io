@@ -627,8 +627,9 @@ p {
   color: var(--text-muted);
 }
 
-/* Rules & Card Values Table */
-.rules-list {
+/* Rules, Changelog & Card Values Table */
+.rules-list,
+.changelog-list {
   margin: 0 0 24px;
   padding-left: 20px;
   max-width: 68ch;
@@ -637,7 +638,13 @@ p {
   gap: 10px;
 }
 
-.rules-list strong {
+.changelog-list {
+  margin-bottom: 0;
+  gap: 8px;
+}
+
+.rules-list strong,
+.changelog-list strong {
   color: var(--text);
 }
 

@@ -10,7 +10,7 @@
   --border-strong: #cfcfca;
   --accent: #166534;
   --accent-hover: #14532d;
-  --container: 960px;
+  --container: 1060px;
   --header-height: 64px;
   --radius-sm: 8px;
   --radius-md: 10px;
@@ -251,6 +251,13 @@ p {
   border-color: #b4b4ae;
 }
 
+.btn-muted {
+  background: var(--surface);
+  border-color: var(--border);
+  color: var(--text-subtle);
+  cursor: default;
+}
+
 /* Landing Intro */
 .intro {
   padding: 56px 0 36px;
@@ -272,7 +279,7 @@ p {
 
 .games-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
 }
 
@@ -330,6 +337,7 @@ p {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   padding: 14px;
+  margin-top: auto;
   margin-bottom: 20px;
   background: var(--surface);
   border-radius: var(--radius-md);
@@ -345,11 +353,14 @@ p {
   background: #111111;
 }
 
+.card-previews.ratio-5-8 img {
+  aspect-ratio: 5 / 8;
+}
+
 .game-card-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-top: auto;
 }
 
 /* Individual Game Page Header */
@@ -505,6 +516,10 @@ p {
   border: 1px solid var(--border);
   background: #111111;
   transition: border-color 0.15s ease;
+}
+
+.gallery-track.ratio-5-8 .gallery-item img {
+  aspect-ratio: 5 / 8;
 }
 
 .gallery-item:hover img {
@@ -727,6 +742,12 @@ p {
 }
 
 /* Other Game Compact Link */
+.other-games-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
 .other-game {
   display: flex;
   align-items: center;
@@ -805,6 +826,12 @@ p {
 }
 
 /* Responsive */
+@media (max-width: 960px) {
+  .games-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 760px) {
   .container,
   .header-inner {
@@ -863,6 +890,7 @@ p {
   }
 
   .games-grid,
+  .other-games-grid,
   .feature-list,
   .specs-list {
     grid-template-columns: 1fr;

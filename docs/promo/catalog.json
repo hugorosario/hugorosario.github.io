@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-26T14:50:00Z",
+  "ttlHours": 24,
+  "defaults": {
+    "minMatchesBeforePostGamePrompt": 3,
+    "postGameCooldownHours": 48,
+    "maxPostGameImpressionsPerApp": 3,
+    "suppressAfterInterstitialAd": true,
+    "utmMedium": "cross_promo"
+  },
+  "apps": [
+    {
+      "id": "lerpa",
+      "packageId": "com.hugorosario.lerpa",
+      "enabled": false,
+      "priority": 110,
+      "badge": "NEW",
+      "iconUrl": "https://hugorosario.github.io/assets/images/lerpa-icon.webp",
+      "accentColor": "#854d0e",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.hugorosario.lerpa",
+      "websiteUrl": "https://hugorosario.github.io/lerpa/",
+      "minAndroidSdk": 24,
+      "translations": {
+        "pt": {
+          "title": "Lerpa",
+          "tagline": "O clássico jogo português de 3 cartas — rápido, offline e sem batota.",
+          "cta": "Instalar grátis",
+          "badgeText": "Novo"
+        },
+        "en": {
+          "title": "Lerpa",
+          "tagline": "The classic Portuguese 3-card trick game — fast, offline, and fair AI.",
+          "cta": "Install free",
+          "badgeText": "New"
+        },
+        "es": {
+          "title": "Lerpa",
+          "tagline": "El clásico juego portugués de 3 cartas: rápido, offline y sin trampas.",
+          "cta": "Instalar gratis",
+          "badgeText": "Nuevo"
+        },
+        "fr": {
+          "title": "Lerpa",
+          "tagline": "Le jeu portugais classique à 3 cartes — rapide, hors ligne et équitable.",
+          "cta": "Installer gratuitement",
+          "badgeText": "Nouveau"
+        },
+        "de": {
+          "title": "Lerpa",
+          "tagline": "Das klassische portugiesische 3-Karten-Spiel — schnell, offline und fair.",
+          "cta": "Gratis installieren",
+          "badgeText": "Neu"
+        },
+        "it": {
+          "title": "Lerpa",
+          "tagline": "Il classico gioco portoghese da 3 carte: veloce, offline e onesto.",
+          "cta": "Installa gratis",
+          "badgeText": "Nuovo"
+        },
+        "zh": {
+          "title": "Lerpa",
+          "tagline": "经典葡萄牙 3 张牌游戏 — 节奏紧凑、离线畅玩、公平 AI。",
+          "cta": "免费安装",
+          "badgeText": "新游戏"
+        },
+        "hi": {
+          "title": "Lerpa",
+          "tagline": "क्लासिक पुर्तगाली 3-पत्तों का खेल — तेज़, ऑफ़लाइन और निष्पक्ष AI।",
+          "cta": "मुफ़्त इंस्टॉल करें",
+          "badgeText": "नया"
+        }
+      }
+    },
+    {
+      "id": "sueca",
+      "packageId": "com.hugorosario.sueca",
+      "enabled": true,
+      "priority": 100,
+      "badge": "POPULAR",
+      "iconUrl": "https://hugorosario.github.io/assets/images/sueca-icon.webp",
+      "accentColor": "#166534",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.hugorosario.sueca",
+      "websiteUrl": "https://hugorosario.github.io/sueca/",
+      "minAndroidSdk": 24,
+      "translations": {
+        "pt": {
+          "title": "Sueca",
+          "tagline": "O clássico em duplas — solo contra IA ou multiplayer online.",
+          "cta": "Instalar grátis",
+          "badgeText": "Popular"
+        },
+        "en": {
+          "title": "Sueca",
+          "tagline": "The classic 4-player partnership game — solo AI or online.",
+          "cta": "Install free",
+          "badgeText": "Popular"
+        },
+        "es": {
+          "title": "Sueca",
+          "tagline": "El clásico juego en parejas: solo contra IA u online.",
+          "cta": "Instalar gratis",
+          "badgeText": "Popular"
+        },
+        "fr": {
+          "title": "Sueca",
+          "tagline": "Le classique en équipes — solo contre l’IA ou en ligne.",
+          "cta": "Installer gratuitement",
+          "badgeText": "Populaire"
+        },
+        "de": {
+          "title": "Sueca",
+          "tagline": "Der Klassiker im Team — solo gegen KI oder online spielen.",
+          "cta": "Gratis installieren",
+          "badgeText": "Beliebt"
+        },
+        "it": {
+          "title": "Sueca",
+          "tagline": "Il classico a coppie: in singolo contro l’IA oppure online.",
+          "cta": "Installa gratis",
+          "badgeText": "Popolare"
+        },
+        "zh": {
+          "title": "Sueca",
+          "tagline": "经典四人搭档纸牌游戏 — 单人 AI 或在线联机对战。",
+          "cta": "免费安装",
+          "badgeText": "热门"
+        },
+        "hi": {
+          "title": "Sueca",
+          "tagline": "क्लासिक 4-खिलाड़ी पार्टनरशिप कार्ड गेम — ऑफ़लाइन AI या ऑनलाइन।",
+          "cta": "मुफ़्त इंस्टॉल करें",
+          "badgeText": "लोकप्रिय"
+        }
+      }
+    },
+    {
+      "id": "sobedesce",
+      "packageId": "com.hugorosario.sobedesce",
+      "enabled": true,
+      "priority": 90,
+      "badge": null,
+      "iconUrl": "https://hugorosario.github.io/assets/images/sobedesce-icon.webp",
+      "accentColor": "#14532d",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.hugorosario.sobedesce",
+      "websiteUrl": "https://hugorosario.github.io/up-and-down/",
+      "minAndroidSdk": 24,
+      "translations": {
+        "pt": {
+          "title": "Sobe e Desce",
+          "tagline": "Cada jogador por si — IA justa, offline e Nearby local.",
+          "cta": "Instalar grátis",
+          "badgeText": null
+        },
+        "en": {
+          "title": "Up and Down: Sobe e Desce",
+          "tagline": "Every player for themselves — fair AI, offline & local Nearby.",
+          "cta": "Install free",
+          "badgeText": null
+        },
+        "es": {
+          "title": "Sobe e Desce",
+          "tagline": "Cada jugador por su cuenta: IA justa, offline y Nearby local.",
+          "cta": "Instalar gratis",
+          "badgeText": null
+        },
+        "fr": {
+          "title": "Sobe e Desce",
+          "tagline": "Chacun pour soi — IA équitable, hors ligne et jeu local Nearby.",
+          "cta": "Installer gratuitement",
+          "badgeText": null
+        },
+        "de": {
+          "title": "Sobe e Desce",
+          "tagline": "Jeder gegen jeden — faire KI, offline und lokales Nearby-Spiel.",
+          "cta": "Gratis installieren",
+          "badgeText": null
+        },
+        "it": {
+          "title": "Sobe e Desce",
+          "tagline": "Ognuno per sé: IA onesta, offline e modalità locale Nearby.",
+          "cta": "Installa gratis",
+          "badgeText": null
+        },
+        "zh": {
+          "title": "Sobe e Desce",
+          "tagline": "四人各自为战 — 公平 AI、离线单机与本地 Nearby 联机。",
+          "cta": "免费安装",
+          "badgeText": null
+        },
+        "hi": {
+          "title": "Sobe e Desce",
+          "tagline": "हर खिलाड़ी अकेले खेले — निष्पक्ष AI, ऑफ़लाइन और लोकल Nearby।",
+          "cta": "मुफ़्त इंस्टॉल करें",
+          "badgeText": null
+        }
+      }
+    }
+  ]
+}

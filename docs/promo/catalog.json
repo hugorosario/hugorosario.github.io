@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T14:50:00Z",
+  "updatedAt": "2026-12-28T15:42:00Z",
   "ttlHours": 24,
   "defaults": {
     "minMatchesBeforePostGamePrompt": 3,
@@ -13,7 +13,7 @@
     {
       "id": "lerpa",
       "packageId": "com.hugorosario.lerpa",
-      "enabled": false,
+      "enabled": true,
       "priority": 110,
       "badge": "NEW",
       "iconUrl": "https://hugorosario.github.io/assets/images/lerpa-icon.png",
